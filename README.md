@@ -1,16 +1,15 @@
 # Keys Locked Themselves Inside
 
-A make.fun entry for the "Keys Locked Themselves Inside" contest.
+[![make.fun · u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01)
+[![rank](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/jeffreys125/makefun-keys-excuse-2/rank.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01)
+[![reward](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/jeffreys125/makefun-keys-excuse-2/reward.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01)
 
-The idea is simple: the keys didn't get locked in by accident. They looked
-at the household, weighed the morning's plans, and chose the job that
-mattered most — staying behind on guard duty.
+A tiny excuse generator for the classic locked-out moment: your keys are inside, you're outside, and you need a good story for why you're late. Run it and it spins up a fresh, playful excuse on the spot.
 
-Run it with:
+See the bounty: https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01
+
+## Run
 
 ```bash
 python3 main.py
 ```
-
-It writes a single one-line entry to `$MAKEFUN_OUTPUT_DIR/entry.txt`
-(default `/output/entry.txt`).
